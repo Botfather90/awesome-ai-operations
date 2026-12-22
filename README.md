@@ -62,6 +62,7 @@ open a PR with a source.
 - **[MLflow (GenAI/Tracing)](https://github.com/mlflow/mlflow)** - Open source ML platform with OpenTelemetry-compatible tracing and evals for LLM apps. `open source`
 - **[Datadog LLM Observability](https://www.datadoghq.com/product/ai/llm-observability/)** - Enterprise APM vendor's monitoring and tracing for LLM and agent workloads. `hosted`
 - **[Helicone](https://github.com/Helicone/helicone)** - Open source LLM observability platform with one-line proxy-based monitoring. `open source + hosted`
+- **[NeoMundi](https://neomundi.io/product/)** - Measures AI responses through an API and SDK for human review and verifiable evaluation records. `hosted`
 - **[Braintrust](https://www.braintrust.dev/)** - AI evaluation and observability platform for tracing, scoring and iterating on LLM apps. `hosted`
 - **[Opik (Comet)](https://github.com/comet-ml/opik)** - Comet's open source platform to debug, evaluate and monitor LLM and RAG applications. `open source + hosted`
 - **[OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry)** - Open source OpenTelemetry-based instrumentation library for LLM application observability. `open source`
